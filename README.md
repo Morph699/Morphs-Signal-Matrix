@@ -1,5 +1,4 @@
-
-<img width="1120" height="2000" alt="Signal Matrix" src="https://github.com/user-attachments/assets/4bd1bec2-369a-4dfa-8b56-8c5a806f196a" />
+<img width="896" height="436" alt="image" src="https://github.com/user-attachments/assets/2d7ae3ea-17bf-401e-b905-0881926b7a75" />
 
 **Morphs Signal Matrix** is an advanced tri-spectrum forensic scanning utility engineered to detect ambient electromagnetic fields, analyze hidden ultrasonic acoustic frequencies, and visualize radio-frequency carrier waves directly through your hardware sensors.
 
